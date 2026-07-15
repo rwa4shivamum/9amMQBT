@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="box">
+      <!-- Login Form -->
+      <div id="loginForm">
+        <h2>Login</h2>
+
+        <input type="email" id="loginEmail" placeholder="Email" />
+        <input type="password" id="loginPassword" placeholder="Password" />
+
+        <button onclick="login()">Login</button>
+
+        <p>
+          Don't have an account?
+          <a onclick="showSignup()">Create Account</a>
+        </p>
+      </div>
+
+      <!-- Signup Form -->
+      <div id="signupForm">
+        <h2>Signup</h2>
+
+        <input type="text" id="signupName" placeholder="Name" />
+        <input type="email" id="signupEmail" placeholder="Email" />
+        <input type="password" id="signupPassword" placeholder="Password" />
+
+        <button onclick="signup()">Signup</button>
+
+        <p>
+          Already have an account?
+          <a onclick="showLogin()">Login</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

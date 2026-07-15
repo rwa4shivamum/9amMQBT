@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      
+      /* Extra small devices (phones, 600px and down) */
+      @media only screen and (max-width: 600px) {
+
+      }
+
+      /* Small devices (portrait tablets and large phones, 600px and up) */
+      @media only screen and (min-width: 600px) {
+
+      }
+
+      /* Medium devices (landscape tablets, 768px and up) */
+      @media only screen and (max-width: 768px) {
+          #parentDiv {
+        background-color: blue;
+        width: 500px;
+        height: 300px;
+        margin: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+      }
+      #parentDiv > div {
+        background-color: blueviolet;
+        width: 200px;
+        height: 100px;
+        border: 2px solid black;
+      }
+      #parentDiv > div::after{
+        content: "after 768px to 992px";
+        font-size: large;
+      }
+      }
+
+      /* Large devices (laptops/desktops, 992px and up) */
+      @media only screen and (min-width: 992px) {
+        #parentDiv {
+        background-color: blue;
+        width: 800px;
+        height: 500px;
+        margin: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+      }
+      #parentDiv > div {
+        background-color: blueviolet;
+        width: 300px;
+        height: 200px;
+        border: 2px solid black;
+      }
+      #parentDiv > div::after{
+        content: "from 992px to 1200px";
+        font-size: large;
+      }
+      }
+
+      /* Extra large devices (large laptops and desktops, 1200px and up) */
+      @media only screen and (min-width: 1200px) {
+        #parentDiv {
+        background-color: blue;
+        width: 1200px;
+        height: 800px;
+        margin: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+      }
+      #parentDiv > div {
+        background-color: blueviolet;
+        width: 500px;
+        height: 400px;
+        border: 2px solid black;
+      }
+      #parentDiv > div::after{
+        content: "after 1200px";
+        font-size: large;
+      }
+      }
+      /* max-width =< 768px applicable and min-width >= 768px
+              if i apply min-width on 768px then till 768px media query will applicapble and if I shrink my width below 768px then it will not apply
+              if i apply max-width on 768px so then before 768px media query will applicapble and if I expand the width after 768px then it will not apply*/
+    </style>
+  </head>
+  <body>
+    <div id="parentDiv">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </body>
+</html>
