@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            width: 100%;
+            display: flex;
+        }
+        header > div{
+            width: 25%;
+            height: 40px;
+            background-color: aqua;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        @media (max-width:762px){
+            header{
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>Home</div>
+        <div>carrer</div>
+        <div>about</div>
+        <div>login</div>
+    </header>
+</body>
+</html>
